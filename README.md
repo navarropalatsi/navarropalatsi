@@ -69,10 +69,6 @@ I am a self-taught learner by nature. Beyond the university curriculum, I active
 
 ---
 
-### 🧪 The Learning Laboratory: Graph & AI
-
-I believe the best way to master new concepts is by building. I am currently using my personal projects as a **sandbox** to bridge the gap between traditional DevOps infrastructure and modern AI Engineering.
-
 ### 🧪 Current Lab: Graph-Powered Tourism Recommender
 
 I am using this project as my **engineering laboratory** to bridge the gap between Data Engineering and DevOps. The goal is to build a robust, production-grade backend for a context-aware recommendation system.
