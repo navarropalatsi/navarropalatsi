@@ -73,14 +73,16 @@ I am a self-taught learner by nature. Beyond the university curriculum, I active
 
 I believe the best way to master new concepts is by building. I am currently using my personal projects as a **sandbox** to bridge the gap between traditional DevOps infrastructure and modern AI Engineering.
 
-**Current Experiment**
-*A Proof of Concept (PoC) to explore GraphRAG architectures.*
+### 🧪 Current Lab: Graph-Powered Tourism Recommender
 
-**What I am exploring with this project:**
-* **Structured Knowledge Extraction:** Moving beyond simple vector search to understand how to convert unstructured text (news) into semantic **Knowledge Graphs**.
-* **Local LLM Optimization:** Pushing the limits of local models (**Llama 3 via Ollama**) to perform complex Entity Resolution without relying on paid cloud APIs.
-* **Graph Modeling:** Deepening my understanding of **Cypher** queries and schema design to capture causality in financial data.
-* **The ETL Challenge:** Learning how to build resilient pipelines that ingest, clean, and deduplicate real-world data feeds (RSS/Web).
+I am using this project as my **engineering laboratory** to bridge the gap between Data Engineering and DevOps. The goal is to build a robust, production-grade backend for a context-aware recommendation system.
+
+**Key Experiments in this Lab:**
+* **Graph Data Modeling:** Moving away from relational tables to model complex constraints (accessibility, opening hours) natively in **Neo4j**.
+* **Reliable Software Design:** Implementing **FastAPI** with strict typing (Pydantic) and security best practices to prevent injection attacks.
+* **CI/CD Automation:** Applying a rigorous **DevOps** philosophy, using GitHub Actions to automate testing, linting, and Docker builds on every commit.
+
+**Read more at:** [microproject-place-recommendation-system](https://github.com/navarropalatsi/microproject-place-recommendation-system)
 
 ---
 
